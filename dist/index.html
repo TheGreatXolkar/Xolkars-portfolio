@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Xolkar — cinematic Roblox GFX, game key art, thumbnails and Blender render portfolio.">
+<meta name="theme-color" content="#121212">
+<meta property="og:title" content="XOLKAR | GFX Portfolio">
+<meta property="og:description" content="Roblox game art, cinematic renders and behind-the-scenes Blender work.">
+<meta property="og:image" content="images/tombstone.webp">
+<title>XOLKAR | GFX Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead" id="top">
+  <div class="site-width header-content">
+    <a href="#top" class="wordmark" aria-label="Xolkar home">XOLKAR<span>.</span></a>
+    <nav aria-label="Main navigation"><a href="#work">Artwork</a><a href="#process">Breakdowns</a><a href="#about">Artist</a></nav>
+    <button class="share" id="share" type="button">Share portfolio</button>
+  </div>
+</header>
+<main>
+  <section class="opening" aria-labelledby="hero-title">
+    <div class="site-width introduction">
+      <div class="intro-title"><h1 id="hero-title">XOLKAR<span>.</span></h1><p class="discipline">GFX &amp; 3D ARTIST</p></div>
+      <p class="intro-detail">Roblox game artwork, thumbnails<br class="desktop-only"> and cinematic renders.</p>
+    </div>
+    <div class="feature site-width">
+      <button class="feature-image art-open" type="button" data-art="0" aria-label="View The Fire Serpent in full screen">
+        <img src="images/fire-serpent.webp" alt="Roblox fantasy duel featuring a glowing fire serpent and a wave of water" fetchpriority="high">
+        <span class="photo-control">View artwork <span aria-hidden="true">⤢</span></span>
+      </button>
+      <div class="project-caption feature-caption"><h2>The Fire Serpent</h2><span>Fantasy / Fan render</span></div>
+    </div>
+  </section>
+  <section id="work" class="site-width work">
+    <div class="section-header"><h2>Selected work<span>.</span></h2><p>Roblox GFX and game art</p></div>
+    <div class="work-grid">
+      <article class="project-card"><button class="art-open artwork" type="button" data-art="1" aria-label="View The Frozen Frontier"><img src="images/frozen-frontier.webp" alt="Frontiersman overlooking a snow-covered village at sunset" loading="lazy"><span class="photo-control">View <span aria-hidden="true">⤢</span></span></button><div class="project-caption"><h3>The Frozen Frontier</h3><span>Historical / Environment</span></div></article>
+      <article class="project-card"><button class="art-open artwork" type="button" data-art="2" aria-label="View Into the Ice"><img src="images/ice-cave.webp" alt="Hunter confronting a bear in a blue ice cavern lit by a lantern" loading="lazy"><span class="photo-control">View <span aria-hidden="true">⤢</span></span></button><div class="project-caption"><h3>Into the Ice</h3><span>Survival / Environment</span></div></article>
+      <article class="project-card"><button class="art-open artwork" type="button" data-art="3" aria-label="View Infernal Riders"><img src="images/infernal-riders.webp" alt="Flaming skeletal riders on a motorcycle and horse beneath the moon" loading="lazy"><span class="photo-control">View <span aria-hidden="true">⤢</span></span></button><div class="project-caption"><h3>Infernal Riders</h3><span>Dark fantasy / Fan render</span></div></article>
+      <article class="project-card"><button class="art-open artwork" type="button" data-art="4" aria-label="View The Corridor"><img src="images/corridor.webp" alt="Roblox science fiction action scene with a red lightsaber, sparks and smoky corridor" loading="lazy"><span class="photo-control">View <span aria-hidden="true">⤢</span></span></button><div class="project-caption"><h3>The Corridor</h3><span>Sci-fi / Fan render</span></div></article>
+      <article class="project-card wide-project"><button class="art-open artwork" type="button" data-art="5" aria-label="View Tombstone"><img src="images/tombstone.webp" alt="Tombstone game key art with mounted cowboys, a train and gold in a desert chase" loading="lazy"><span class="photo-control">View artwork <span aria-hidden="true">⤢</span></span></button><div class="project-caption"><h3>Tombstone</h3><span>Western / Game key art</span></div></article>
+    </div>
+  </section>
+  <section id="process" class="breakdowns">
+    <div class="site-width">
+      <div class="section-header"><h2>Render breakdowns<span>.</span></h2><p>Blender scene setup and final renders</p></div>
+      <div class="process-tabs" role="tablist" aria-label="Choose a project">
+        <button type="button" role="tab" aria-selected="true" aria-controls="process-panel" id="tab-0" data-process="0"><img src="images/fire-serpent.webp" alt="" loading="lazy"><span>Fire Serpent</span></button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="process-panel" id="tab-1" data-process="1"><img src="images/infernal-riders.webp" alt="" loading="lazy"><span>Infernal Riders</span></button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="process-panel" id="tab-2" data-process="2"><img src="images/corridor.webp" alt="" loading="lazy"><span>The Corridor</span></button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="process-panel" id="tab-3" data-process="3"><img src="images/tombstone.webp" alt="" loading="lazy"><span>Tombstone</span></button>
+      </div>
+      <div id="process-panel" role="tabpanel" aria-labelledby="tab-0" tabindex="0">
+        <div class="process-grid">
+          <div class="process-card"><button id="viewport-open" type="button" aria-label="Enlarge Blender viewport"><img loading="lazy" id="viewport-img" src="images/fire-serpent-process.webp" alt="Blender viewport of The Fire Serpent"><span class="photo-control">Enlarge <span aria-hidden="true">⤢</span></span></button><span class="process-label">Blender viewport</span></div>
+          <div class="process-card"><button id="final-open" type="button" aria-label="Enlarge final render"><img loading="lazy" id="final-img" src="images/fire-serpent.webp" alt="Final render of The Fire Serpent"><span class="photo-control">Enlarge <span aria-hidden="true">⤢</span></span></button><span class="process-label">Final render</span></div>
+        </div>
+        <p id="process-note" class="process-note">Fire and water effects, dramatic contrast, and a reflective environment bring the duel to life.</p>
+      </div>
+    </div>
+  </section>
+  <section id="about" class="site-width artist">
+    <div><span class="section-label">About</span><h2>Xolkar<span>.</span></h2></div>
+    <p>I create cinematic Roblox GFX, with an interest in dramatic lighting, character posing and environments. My work ranges from game thumbnails and promotional art to fantasy and historical scenes, built and rendered in Blender.</p>
+  </section>
+</main>
+<footer class="site-width footer"><a href="#top" class="wordmark">XOLKAR<span>.</span></a><span>GFX &amp; 3D artwork</span><a href="#top" class="top-link">Back to top</a></footer>
+<dialog id="lightbox" aria-label="Artwork preview">
+  <div class="lightbox-bar"><div><h2 id="lightbox-title"></h2><p id="lightbox-subtitle"></p></div><button type="button" id="close" aria-label="Close artwork preview">×</button></div>
+  <div class="lightbox-image"><button type="button" class="light-prev" id="prev" aria-label="Previous artwork">‹</button><img id="lightbox-img" alt=""><button type="button" class="light-next" id="next" aria-label="Next artwork">›</button></div>
+  <div class="lightbox-bottom"><span id="lightbox-count"></span><span>Arrow keys to browse · Esc to close</span></div>
+</dialog>
+<div role="status" id="toast" class="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
